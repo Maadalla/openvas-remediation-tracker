@@ -1,0 +1,4 @@
+IP,Port,Port Protocol,NVT OID,NVT Name,CVSS
+192.0.2.10,443,tcp,2.25.101,Example outdated web component,7.5
+192.0.2.20,443,tcp,2.25.102,Example certificate configuration,5.3
+192.0.2.20,443,tcp,2.25.102,Example certificate configuration,5.3
